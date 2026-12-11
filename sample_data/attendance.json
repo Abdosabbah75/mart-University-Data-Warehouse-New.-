@@ -1,1 +1,196 @@
-{"attendance":[{"attendance_id":"ATT-1001","student_id":"1001","course_id":"CS101","attendance_date":"2026-10-01","attendance_status":"present","updated_at":"2026-10-01T12:00:00Z"}]}
+{
+  "attendance": [
+    {
+      "attendance_id": "ATT-2001",
+      "student_id": "1001",
+      "course_id": "CS101",
+      "attendance_date": "2026-10-01",
+      "attendance_status": "present",
+      "updated_at": "2026-10-01T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2002",
+      "student_id": "1001",
+      "course_id": "CS101",
+      "attendance_date": "2026-10-08",
+      "attendance_status": "present",
+      "updated_at": "2026-10-08T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2003",
+      "student_id": "1002",
+      "course_id": "CS202",
+      "attendance_date": "2026-10-02",
+      "attendance_status": "present",
+      "updated_at": "2026-10-02T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2004",
+      "student_id": "1002",
+      "course_id": "CS202",
+      "attendance_date": "2026-10-09",
+      "attendance_status": "present",
+      "updated_at": "2026-10-09T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2005",
+      "student_id": "1003",
+      "course_id": "DB201",
+      "attendance_date": "2026-10-03",
+      "attendance_status": "present",
+      "updated_at": "2026-10-03T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2006",
+      "student_id": "1003",
+      "course_id": "DB201",
+      "attendance_date": "2026-10-10",
+      "attendance_status": "present",
+      "updated_at": "2026-10-10T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2007",
+      "student_id": "1004",
+      "course_id": "IS210",
+      "attendance_date": "2026-10-04",
+      "attendance_status": "present",
+      "updated_at": "2026-10-04T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2008",
+      "student_id": "1004",
+      "course_id": "IS210",
+      "attendance_date": "2026-10-11",
+      "attendance_status": "present",
+      "updated_at": "2026-10-11T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2009",
+      "student_id": "1005",
+      "course_id": "IS305",
+      "attendance_date": "2026-10-05",
+      "attendance_status": "present",
+      "updated_at": "2026-10-05T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2010",
+      "student_id": "1005",
+      "course_id": "IS305",
+      "attendance_date": "2026-10-12",
+      "attendance_status": "absent",
+      "updated_at": "2026-10-12T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2011",
+      "student_id": "1006",
+      "course_id": "BUS110",
+      "attendance_date": "2026-10-01",
+      "attendance_status": "absent",
+      "updated_at": "2026-10-01T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2012",
+      "student_id": "1006",
+      "course_id": "BUS110",
+      "attendance_date": "2026-10-08",
+      "attendance_status": "present",
+      "updated_at": "2026-10-08T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2013",
+      "student_id": "1007",
+      "course_id": "CS101",
+      "attendance_date": "2026-10-02",
+      "attendance_status": "present",
+      "updated_at": "2026-10-02T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2014",
+      "student_id": "1007",
+      "course_id": "CS101",
+      "attendance_date": "2026-10-09",
+      "attendance_status": "present",
+      "updated_at": "2026-10-09T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2015",
+      "student_id": "1008",
+      "course_id": "CS202",
+      "attendance_date": "2026-10-03",
+      "attendance_status": "present",
+      "updated_at": "2026-10-03T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2016",
+      "student_id": "1008",
+      "course_id": "CS202",
+      "attendance_date": "2026-10-10",
+      "attendance_status": "present",
+      "updated_at": "2026-10-10T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2017",
+      "student_id": "1009",
+      "course_id": "DB201",
+      "attendance_date": "2026-10-04",
+      "attendance_status": "present",
+      "updated_at": "2026-10-04T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2018",
+      "student_id": "1009",
+      "course_id": "DB201",
+      "attendance_date": "2026-10-11",
+      "attendance_status": "present",
+      "updated_at": "2026-10-11T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2019",
+      "student_id": "1010",
+      "course_id": "IS210",
+      "attendance_date": "2026-10-05",
+      "attendance_status": "present",
+      "updated_at": "2026-10-05T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2020",
+      "student_id": "1010",
+      "course_id": "IS210",
+      "attendance_date": "2026-10-12",
+      "attendance_status": "present",
+      "updated_at": "2026-10-12T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2021",
+      "student_id": "1011",
+      "course_id": "IS305",
+      "attendance_date": "2026-10-01",
+      "attendance_status": "present",
+      "updated_at": "2026-10-01T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2022",
+      "student_id": "1011",
+      "course_id": "IS305",
+      "attendance_date": "2026-10-08",
+      "attendance_status": "absent",
+      "updated_at": "2026-10-08T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2023",
+      "student_id": "1012",
+      "course_id": "BUS110",
+      "attendance_date": "2026-10-02",
+      "attendance_status": "absent",
+      "updated_at": "2026-10-02T12:00:00Z"
+    },
+    {
+      "attendance_id": "ATT-2024",
+      "student_id": "1012",
+      "course_id": "BUS110",
+      "attendance_date": "2026-10-09",
+      "attendance_status": "present",
+      "updated_at": "2026-10-09T12:00:00Z"
+    }
+  ]
+}
