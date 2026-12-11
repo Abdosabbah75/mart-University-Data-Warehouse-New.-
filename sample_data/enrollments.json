@@ -1,1 +1,100 @@
-{"enrollments":[{"enrollment_id":"ENR-1001","student_id":"1001","course_id":"CS101","enrollment_date":"2026-09-15","status":"active","updated_at":"2026-09-15T10:00:00Z"}]}
+{
+  "enrollments": [
+    {
+      "enrollment_id": "ENR-1001",
+      "student_id": "1001",
+      "course_id": "CS101",
+      "enrollment_date": "2026-09-10",
+      "status": "active",
+      "updated_at": "2026-09-10T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1002",
+      "student_id": "1002",
+      "course_id": "CS202",
+      "enrollment_date": "2026-09-11",
+      "status": "active",
+      "updated_at": "2026-09-11T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1003",
+      "student_id": "1003",
+      "course_id": "DB201",
+      "enrollment_date": "2026-09-12",
+      "status": "active",
+      "updated_at": "2026-09-12T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1004",
+      "student_id": "1004",
+      "course_id": "IS210",
+      "enrollment_date": "2026-09-13",
+      "status": "active",
+      "updated_at": "2026-09-13T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1005",
+      "student_id": "1005",
+      "course_id": "IS305",
+      "enrollment_date": "2026-09-14",
+      "status": "active",
+      "updated_at": "2026-09-14T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1006",
+      "student_id": "1006",
+      "course_id": "BUS110",
+      "enrollment_date": "2026-09-15",
+      "status": "active",
+      "updated_at": "2026-09-15T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1007",
+      "student_id": "1007",
+      "course_id": "CS101",
+      "enrollment_date": "2026-09-16",
+      "status": "active",
+      "updated_at": "2026-09-16T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1008",
+      "student_id": "1008",
+      "course_id": "CS202",
+      "enrollment_date": "2026-09-17",
+      "status": "active",
+      "updated_at": "2026-09-17T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1009",
+      "student_id": "1009",
+      "course_id": "DB201",
+      "enrollment_date": "2026-09-18",
+      "status": "active",
+      "updated_at": "2026-09-18T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1010",
+      "student_id": "1010",
+      "course_id": "IS210",
+      "enrollment_date": "2026-09-19",
+      "status": "active",
+      "updated_at": "2026-09-19T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1011",
+      "student_id": "1011",
+      "course_id": "IS305",
+      "enrollment_date": "2026-09-20",
+      "status": "active",
+      "updated_at": "2026-09-20T10:00:00Z"
+    },
+    {
+      "enrollment_id": "ENR-1012",
+      "student_id": "1012",
+      "course_id": "BUS110",
+      "enrollment_date": "2026-09-21",
+      "status": "active",
+      "updated_at": "2026-09-21T10:00:00Z"
+    }
+  ]
+}
