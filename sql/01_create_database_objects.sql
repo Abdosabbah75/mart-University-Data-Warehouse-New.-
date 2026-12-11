@@ -1,108 +1,41 @@
-/* Run in the target SQL Server database. Create the database separately if needed. */
-IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name = 'stg') EXEC('CREATE SCHEMA stg');
-IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name = 'dw') EXEC('CREATE SCHEMA dw');
-IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name = 'audit') EXEC('CREATE SCHEMA audit');
+/* Smart University Data Warehouse - SQL Server baseline.
+   Run this script in the target database. Re-runnable for existing objects. */
+IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name='stg') EXEC('CREATE SCHEMA stg');
+IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name='dw') EXEC('CREATE SCHEMA dw');
+IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name='audit') EXEC('CREATE SCHEMA audit');
 GO
-
-IF OBJECT_ID('stg.Student', 'U') IS NULL
-BEGIN
-    CREATE TABLE stg.Student (
-        StagingStudentKey BIGINT IDENTITY(1,1) PRIMARY KEY,
-        StudentID INT NOT NULL,
-        FirstName NVARCHAR(100) NOT NULL,
-        LastName NVARCHAR(100) NOT NULL,
-        Email NVARCHAR(255) NOT NULL,
-        DepartmentName NVARCHAR(150) NOT NULL,
-        SourceSystem NVARCHAR(100) NOT NULL,
-        BatchID UNIQUEIDENTIFIER NOT NULL,
-        SourceUpdatedAt DATETIME2 NULL,
-        LoadedAt DATETIME2 NOT NULL CONSTRAINT DF_stg_Student_LoadedAt DEFAULT SYSUTCDATETIME()
-    );
-END;
+IF OBJECT_ID('stg.Student','U') IS NULL CREATE TABLE stg.Student(StageID BIGINT IDENTITY PRIMARY KEY,StudentID NVARCHAR(50) NOT NULL,FirstName NVARCHAR(100) NOT NULL,LastName NVARCHAR(100) NOT NULL,Email NVARCHAR(255) NULL,Department NVARCHAR(150) NULL,SourceSystem NVARCHAR(100) NOT NULL,SourceUpdatedAt DATETIME2 NULL,BatchID UNIQUEIDENTIFIER NOT NULL,RecordHash CHAR(64) NOT NULL,LoadedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT UQ_stg_Student_Source UNIQUE(StudentID,SourceSystem,RecordHash));
 GO
-
-IF OBJECT_ID('dw.Dim_Student', 'U') IS NULL
-BEGIN
-    CREATE TABLE dw.Dim_Student (
-        StudentKey INT IDENTITY(1,1) PRIMARY KEY,
-        StudentID INT NOT NULL,
-        FirstName NVARCHAR(100) NOT NULL,
-        LastName NVARCHAR(100) NOT NULL,
-        Email NVARCHAR(255) NOT NULL,
-        DepartmentName NVARCHAR(150) NOT NULL,
-        EffectiveFrom DATETIME2 NOT NULL,
-        EffectiveTo DATETIME2 NOT NULL,
-        IsCurrent BIT NOT NULL,
-        VersionNumber INT NOT NULL
-    );
-    CREATE UNIQUE INDEX UX_Dim_Student_Current
-        ON dw.Dim_Student(StudentID) WHERE IsCurrent = 1;
-END;
+IF OBJECT_ID('stg.Course','U') IS NULL CREATE TABLE stg.Course(StageID BIGINT IDENTITY PRIMARY KEY,CourseID NVARCHAR(50) NOT NULL,CourseName NVARCHAR(200) NOT NULL,Department NVARCHAR(150) NULL,Credits DECIMAL(5,2) NULL,SourceSystem NVARCHAR(100) NOT NULL,SourceUpdatedAt DATETIME2 NULL,BatchID UNIQUEIDENTIFIER NOT NULL,RecordHash CHAR(64) NOT NULL,LoadedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT UQ_stg_Course_Source UNIQUE(CourseID,SourceSystem,RecordHash));
 GO
-
-IF OBJECT_ID('dw.Dim_Course', 'U') IS NULL
-BEGIN
-    CREATE TABLE dw.Dim_Course (
-        CourseKey INT IDENTITY(1,1) PRIMARY KEY,
-        CourseID INT NOT NULL UNIQUE,
-        CourseName NVARCHAR(200) NOT NULL,
-        DepartmentName NVARCHAR(150) NULL
-    );
-END;
+IF OBJECT_ID('stg.Enrollment','U') IS NULL CREATE TABLE stg.Enrollment(StageID BIGINT IDENTITY PRIMARY KEY,EnrollmentID NVARCHAR(50) NOT NULL,StudentID NVARCHAR(50) NOT NULL,CourseID NVARCHAR(50) NOT NULL,EnrollmentDate DATE NOT NULL,Status NVARCHAR(40) NULL,SourceSystem NVARCHAR(100) NOT NULL,SourceUpdatedAt DATETIME2 NULL,BatchID UNIQUEIDENTIFIER NOT NULL,RecordHash CHAR(64) NOT NULL,LoadedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT UQ_stg_Enrollment_Source UNIQUE(EnrollmentID,SourceSystem,RecordHash));
 GO
-
-IF OBJECT_ID('dw.Dim_Date', 'U') IS NULL
-BEGIN
-    CREATE TABLE dw.Dim_Date (
-        DateKey INT PRIMARY KEY,
-        FullDate DATE NOT NULL UNIQUE,
-        [Year] SMALLINT NOT NULL,
-        [Month] TINYINT NOT NULL,
-        [Day] TINYINT NOT NULL
-    );
-END;
+IF OBJECT_ID('stg.Attendance','U') IS NULL CREATE TABLE stg.Attendance(StageID BIGINT IDENTITY PRIMARY KEY,AttendanceID NVARCHAR(50) NOT NULL,StudentID NVARCHAR(50) NOT NULL,CourseID NVARCHAR(50) NOT NULL,AttendanceDate DATE NOT NULL,AttendanceStatus NVARCHAR(30) NOT NULL,SourceSystem NVARCHAR(100) NOT NULL,SourceUpdatedAt DATETIME2 NULL,BatchID UNIQUEIDENTIFIER NOT NULL,RecordHash CHAR(64) NOT NULL,LoadedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT UQ_stg_Attendance_Source UNIQUE(AttendanceID,SourceSystem,RecordHash));
 GO
-
-IF OBJECT_ID('dw.Fact_Enrollment', 'U') IS NULL
-BEGIN
-    CREATE TABLE dw.Fact_Enrollment (
-        EnrollmentKey BIGINT IDENTITY(1,1) PRIMARY KEY,
-        StudentKey INT NOT NULL,
-        CourseKey INT NOT NULL,
-        EnrollmentDateKey INT NOT NULL,
-        Grade DECIMAL(5,2) NULL,
-        SourceEnrollmentID NVARCHAR(100) NOT NULL,
-        CONSTRAINT FK_FactEnrollment_Student FOREIGN KEY (StudentKey) REFERENCES dw.Dim_Student(StudentKey),
-        CONSTRAINT FK_FactEnrollment_Course FOREIGN KEY (CourseKey) REFERENCES dw.Dim_Course(CourseKey),
-        CONSTRAINT FK_FactEnrollment_Date FOREIGN KEY (EnrollmentDateKey) REFERENCES dw.Dim_Date(DateKey)
-    );
-END;
+IF OBJECT_ID('stg.Payment','U') IS NULL CREATE TABLE stg.Payment(StageID BIGINT IDENTITY PRIMARY KEY,PaymentID NVARCHAR(50) NOT NULL,StudentID NVARCHAR(50) NOT NULL,PaymentDate DATE NOT NULL,Amount DECIMAL(12,2) NOT NULL,Currency CHAR(3) NOT NULL,PaymentStatus NVARCHAR(30) NOT NULL,SourceSystem NVARCHAR(100) NOT NULL,SourceUpdatedAt DATETIME2 NULL,BatchID UNIQUEIDENTIFIER NOT NULL,RecordHash CHAR(64) NOT NULL,LoadedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT UQ_stg_Payment_Source UNIQUE(PaymentID,SourceSystem,RecordHash));
 GO
-
-IF OBJECT_ID('audit.ETL_ErrorLog', 'U') IS NULL
-BEGIN
-    CREATE TABLE audit.ETL_ErrorLog (
-        ErrorID BIGINT IDENTITY(1,1) PRIMARY KEY,
-        BatchID UNIQUEIDENTIFIER NOT NULL,
-        SourceName NVARCHAR(100) NOT NULL,
-        RecordKey NVARCHAR(100) NULL,
-        ErrorMessage NVARCHAR(2000) NOT NULL,
-        RawRecord NVARCHAR(MAX) NULL,
-        LoggedAt DATETIME2 NOT NULL CONSTRAINT DF_ETL_ErrorLog_LoggedAt DEFAULT SYSUTCDATETIME()
-    );
-END;
+IF OBJECT_ID('stg.ExamResult','U') IS NULL CREATE TABLE stg.ExamResult(StageID BIGINT IDENTITY PRIMARY KEY,ExamResultID NVARCHAR(50) NOT NULL,StudentID NVARCHAR(50) NOT NULL,CourseID NVARCHAR(50) NOT NULL,ExamName NVARCHAR(150) NOT NULL,ExamDate DATE NOT NULL,Score DECIMAL(6,2) NOT NULL,MaxScore DECIMAL(6,2) NOT NULL,SourceSystem NVARCHAR(100) NOT NULL,SourceUpdatedAt DATETIME2 NULL,BatchID UNIQUEIDENTIFIER NOT NULL,RecordHash CHAR(64) NOT NULL,LoadedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT UQ_stg_ExamResult_Source UNIQUE(ExamResultID,SourceSystem,RecordHash));
 GO
-
-IF OBJECT_ID('audit.Data_Lineage', 'U') IS NULL
-BEGIN
-    CREATE TABLE audit.Data_Lineage (
-        LineageID BIGINT IDENTITY(1,1) PRIMARY KEY,
-        BatchID UNIQUEIDENTIFIER NOT NULL,
-        SourceName NVARCHAR(100) NOT NULL,
-        SourceRecordCount INT NOT NULL,
-        AcceptedRecordCount INT NOT NULL,
-        RejectedRecordCount INT NOT NULL,
-        LoadCompletedAt DATETIME2 NOT NULL
-    );
-END;
+/* Star schema proposal; SCD2 intentionally deferred pending approval. */
+IF OBJECT_ID('dw.Dim_Student','U') IS NULL CREATE TABLE dw.Dim_Student(StudentKey INT IDENTITY PRIMARY KEY,StudentID NVARCHAR(50) NOT NULL UNIQUE,FirstName NVARCHAR(100) NOT NULL,LastName NVARCHAR(100) NOT NULL,Email NVARCHAR(255) NULL,Department NVARCHAR(150) NULL);
+GO
+IF OBJECT_ID('dw.Dim_Course','U') IS NULL CREATE TABLE dw.Dim_Course(CourseKey INT IDENTITY PRIMARY KEY,CourseID NVARCHAR(50) NOT NULL UNIQUE,CourseName NVARCHAR(200) NOT NULL,Department NVARCHAR(150) NULL,Credits DECIMAL(5,2) NULL);
+GO
+IF OBJECT_ID('dw.Dim_Date','U') IS NULL CREATE TABLE dw.Dim_Date(DateKey INT PRIMARY KEY,FullDate DATE NOT NULL UNIQUE,[Year] SMALLINT NOT NULL,[Quarter] TINYINT NOT NULL,[Month] TINYINT NOT NULL,[Day] TINYINT NOT NULL);
+GO
+IF OBJECT_ID('dw.Dim_Department','U') IS NULL CREATE TABLE dw.Dim_Department(DepartmentKey INT IDENTITY PRIMARY KEY,DepartmentName NVARCHAR(150) NOT NULL UNIQUE);
+GO
+IF OBJECT_ID('dw.Fact_Enrollment','U') IS NULL CREATE TABLE dw.Fact_Enrollment(EnrollmentFactKey BIGINT IDENTITY PRIMARY KEY,EnrollmentID NVARCHAR(50) NOT NULL UNIQUE,StudentKey INT NOT NULL REFERENCES dw.Dim_Student(StudentKey),CourseKey INT NOT NULL REFERENCES dw.Dim_Course(CourseKey),EnrollmentDateKey INT NOT NULL REFERENCES dw.Dim_Date(DateKey),Status NVARCHAR(40) NULL);
+GO
+IF OBJECT_ID('dw.Fact_Attendance','U') IS NULL CREATE TABLE dw.Fact_Attendance(AttendanceFactKey BIGINT IDENTITY PRIMARY KEY,AttendanceID NVARCHAR(50) NOT NULL UNIQUE,StudentKey INT NOT NULL REFERENCES dw.Dim_Student(StudentKey),CourseKey INT NOT NULL REFERENCES dw.Dim_Course(CourseKey),AttendanceDateKey INT NOT NULL REFERENCES dw.Dim_Date(DateKey),AttendanceStatus NVARCHAR(30) NOT NULL);
+GO
+IF OBJECT_ID('dw.Fact_Payment','U') IS NULL CREATE TABLE dw.Fact_Payment(PaymentFactKey BIGINT IDENTITY PRIMARY KEY,PaymentID NVARCHAR(50) NOT NULL UNIQUE,StudentKey INT NOT NULL REFERENCES dw.Dim_Student(StudentKey),PaymentDateKey INT NOT NULL REFERENCES dw.Dim_Date(DateKey),Amount DECIMAL(12,2) NOT NULL,Currency CHAR(3) NOT NULL,PaymentStatus NVARCHAR(30) NOT NULL);
+GO
+IF OBJECT_ID('dw.Fact_ExamResult','U') IS NULL CREATE TABLE dw.Fact_ExamResult(ExamResultFactKey BIGINT IDENTITY PRIMARY KEY,ExamResultID NVARCHAR(50) NOT NULL UNIQUE,StudentKey INT NOT NULL REFERENCES dw.Dim_Student(StudentKey),CourseKey INT NOT NULL REFERENCES dw.Dim_Course(CourseKey),ExamDateKey INT NOT NULL REFERENCES dw.Dim_Date(DateKey),ExamName NVARCHAR(150) NOT NULL,Score DECIMAL(6,2) NOT NULL,MaxScore DECIMAL(6,2) NOT NULL);
+GO
+IF OBJECT_ID('audit.ETL_ErrorLog','U') IS NULL CREATE TABLE audit.ETL_ErrorLog(ErrorID BIGINT IDENTITY PRIMARY KEY,BatchID UNIQUEIDENTIFIER NOT NULL,SourceName NVARCHAR(100) NOT NULL,EntityName NVARCHAR(50) NOT NULL,RecordKey NVARCHAR(100) NULL,ErrorType NVARCHAR(100) NOT NULL,ErrorMessage NVARCHAR(2000) NOT NULL,RawRecord NVARCHAR(MAX) NULL,ErrorDate DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),ProcessName NVARCHAR(150) NOT NULL);
+GO
+IF OBJECT_ID('audit.Data_Lineage','U') IS NULL CREATE TABLE audit.Data_Lineage(LineageID BIGINT IDENTITY PRIMARY KEY,BatchID UNIQUEIDENTIFIER NOT NULL,SourceSystem NVARCHAR(100) NOT NULL,EntityName NVARCHAR(50) NOT NULL,SourceRecordCount INT NOT NULL,AcceptedRecordCount INT NOT NULL,RejectedRecordCount INT NOT NULL,DuplicateRecordCount INT NOT NULL,StartedAt DATETIME2 NOT NULL,CompletedAt DATETIME2 NOT NULL);
+GO
+IF OBJECT_ID('audit.ETL_Watermark','U') IS NULL CREATE TABLE audit.ETL_Watermark(SourceSystem NVARCHAR(100) NOT NULL,EntityName NVARCHAR(50) NOT NULL,LastSuccessfulUpdatedAt DATETIME2 NULL,LastSuccessfulBatchID UNIQUEIDENTIFIER NULL,UpdatedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT PK_ETL_Watermark PRIMARY KEY(SourceSystem,EntityName));
 GO
