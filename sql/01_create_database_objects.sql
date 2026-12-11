@@ -1,5 +1,4 @@
-/* Smart University Data Warehouse - SQL Server baseline.
-   Run this script in the target database. Re-runnable for existing objects. */
+/* Smart University Data Warehouse - SQL Server baseline. Re-runnable. */
 IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name='stg') EXEC('CREATE SCHEMA stg');
 IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name='dw') EXEC('CREATE SCHEMA dw');
 IF NOT EXISTS (SELECT 1 FROM sys.schemas WHERE name='audit') EXEC('CREATE SCHEMA audit');
@@ -16,8 +15,27 @@ IF OBJECT_ID('stg.Payment','U') IS NULL CREATE TABLE stg.Payment(StageID BIGINT 
 GO
 IF OBJECT_ID('stg.ExamResult','U') IS NULL CREATE TABLE stg.ExamResult(StageID BIGINT IDENTITY PRIMARY KEY,ExamResultID NVARCHAR(50) NOT NULL,StudentID NVARCHAR(50) NOT NULL,CourseID NVARCHAR(50) NOT NULL,ExamName NVARCHAR(150) NOT NULL,ExamDate DATE NOT NULL,Score DECIMAL(6,2) NOT NULL,MaxScore DECIMAL(6,2) NOT NULL,SourceSystem NVARCHAR(100) NOT NULL,SourceUpdatedAt DATETIME2 NULL,BatchID UNIQUEIDENTIFIER NOT NULL,RecordHash CHAR(64) NOT NULL,LoadedAt DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME(),CONSTRAINT UQ_stg_ExamResult_Source UNIQUE(ExamResultID,SourceSystem,RecordHash));
 GO
-/* Star schema proposal; SCD2 intentionally deferred pending approval. */
-IF OBJECT_ID('dw.Dim_Student','U') IS NULL CREATE TABLE dw.Dim_Student(StudentKey INT IDENTITY PRIMARY KEY,StudentID NVARCHAR(50) NOT NULL UNIQUE,FirstName NVARCHAR(100) NOT NULL,LastName NVARCHAR(100) NOT NULL,Email NVARCHAR(255) NULL,Department NVARCHAR(150) NULL);
+IF OBJECT_ID('dw.Dim_Student','U') IS NULL CREATE TABLE dw.Dim_Student(StudentKey INT IDENTITY PRIMARY KEY,StudentID NVARCHAR(50) NOT NULL,FirstName NVARCHAR(100) NOT NULL,LastName NVARCHAR(100) NOT NULL,Email NVARCHAR(255) NULL,Department NVARCHAR(150) NULL,EffectiveFrom DATETIME2 NOT NULL,EffectiveTo DATETIME2 NULL,IsCurrent BIT NOT NULL,RowHash CHAR(64) NOT NULL);
+GO
+/* Upgrade databases created by the earlier baseline. */
+IF COL_LENGTH('dw.Dim_Student','EffectiveFrom') IS NULL
+BEGIN
+ ALTER TABLE dw.Dim_Student ADD EffectiveFrom DATETIME2 NULL,EffectiveTo DATETIME2 NULL,IsCurrent BIT NULL,RowHash CHAR(64) NULL;
+ UPDATE dw.Dim_Student SET EffectiveFrom=SYSUTCDATETIME(),IsCurrent=1,RowHash=CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(StudentID,'|',FirstName,'|',LastName,'|',ISNULL(Email,''),'|',ISNULL(Department,''))),2);
+ ALTER TABLE dw.Dim_Student ALTER COLUMN EffectiveFrom DATETIME2 NOT NULL;
+ ALTER TABLE dw.Dim_Student ALTER COLUMN IsCurrent BIT NOT NULL;
+ ALTER TABLE dw.Dim_Student ALTER COLUMN RowHash CHAR(64) NOT NULL;
+END;
+GO
+/* Replace the old single-row business-key uniqueness with one-current-row uniqueness. */
+DECLARE @drop nvarchar(max)='';
+SELECT @drop=@drop+'ALTER TABLE dw.Dim_Student DROP CONSTRAINT '+QUOTENAME(k.name)+';'
+FROM sys.key_constraints k JOIN sys.index_columns ic ON ic.object_id=k.parent_object_id AND ic.index_id=k.unique_index_id
+JOIN sys.columns c ON c.object_id=ic.object_id AND c.column_id=ic.column_id
+WHERE k.parent_object_id=OBJECT_ID('dw.Dim_Student') AND k.type='UQ' AND c.name='StudentID';
+IF @drop<>'' EXEC sp_executesql @drop;
+IF NOT EXISTS(SELECT 1 FROM sys.indexes WHERE object_id=OBJECT_ID('dw.Dim_Student') AND name='UX_Dim_Student_Current')
+ CREATE UNIQUE INDEX UX_Dim_Student_Current ON dw.Dim_Student(StudentID) WHERE IsCurrent=1;
 GO
 IF OBJECT_ID('dw.Dim_Course','U') IS NULL CREATE TABLE dw.Dim_Course(CourseKey INT IDENTITY PRIMARY KEY,CourseID NVARCHAR(50) NOT NULL UNIQUE,CourseName NVARCHAR(200) NOT NULL,Department NVARCHAR(150) NULL,Credits DECIMAL(5,2) NULL);
 GO
