@@ -1,20 +1,100 @@
 {
   "students": [
     {
-      "student_id": 1001,
+      "student_id": "1001",
       "first_name": "Mona",
       "last_name": "Ali",
       "email": "mona.ali@example.edu",
       "department": "Computer Science",
-      "updated_at": "2026-12-01T09:00:00"
+      "updated_at": "2026-08-01T08:00:00Z"
     },
     {
-      "student_id": 1002,
+      "student_id": "1002",
       "first_name": "Omar",
       "last_name": "Hassan",
       "email": "omar.hassan@example.edu",
       "department": "Information Systems",
-      "updated_at": "2026-12-02T10:30:00"
+      "updated_at": "2026-08-02T08:00:00Z"
+    },
+    {
+      "student_id": "1003",
+      "first_name": "Nour",
+      "last_name": "Mahmoud",
+      "email": "nour.mahmoud@example.edu",
+      "department": "Computer Science",
+      "updated_at": "2026-08-03T08:00:00Z"
+    },
+    {
+      "student_id": "1004",
+      "first_name": "Youssef",
+      "last_name": "Ibrahim",
+      "email": "youssef.ibrahim@example.edu",
+      "department": "Information Systems",
+      "updated_at": "2026-08-04T08:00:00Z"
+    },
+    {
+      "student_id": "1005",
+      "first_name": "Salma",
+      "last_name": "Khaled",
+      "email": "salma.khaled@example.edu",
+      "department": "Business",
+      "updated_at": "2026-08-05T08:00:00Z"
+    },
+    {
+      "student_id": "1006",
+      "first_name": "Karim",
+      "last_name": "Mostafa",
+      "email": "karim.mostafa@example.edu",
+      "department": "Computer Science",
+      "updated_at": "2026-08-06T08:00:00Z"
+    },
+    {
+      "student_id": "1007",
+      "first_name": "Laila",
+      "last_name": "Ahmed",
+      "email": "laila.ahmed@example.edu",
+      "department": "Business",
+      "updated_at": "2026-08-07T08:00:00Z"
+    },
+    {
+      "student_id": "1008",
+      "first_name": "Adam",
+      "last_name": "Samir",
+      "email": "adam.samir@example.edu",
+      "department": "Information Systems",
+      "updated_at": "2026-08-08T08:00:00Z"
+    },
+    {
+      "student_id": "1009",
+      "first_name": "Farida",
+      "last_name": "Tarek",
+      "email": "farida.tarek@example.edu",
+      "department": "Computer Science",
+      "updated_at": "2026-08-09T08:00:00Z"
+    },
+    {
+      "student_id": "1010",
+      "first_name": "Ziad",
+      "last_name": "Ashraf",
+      "email": "ziad.ashraf@example.edu",
+      "department": "Business",
+      "updated_at": "2026-08-10T08:00:00Z"
+    },
+    {
+      "student_id": "1011",
+      "first_name": "Jana",
+      "last_name": "Amr",
+      "email": "jana.amr@example.edu",
+      "department": "Information Systems",
+      "updated_at": "2026-08-11T08:00:00Z"
+    },
+    {
+      "student_id": "1012",
+      "first_name": "Ali",
+      "last_name": "Sayed",
+      "email": "ali.sayed@example.edu",
+      "department": "Computer Science",
+      "updated_at": "2026-08-12T08:00:00Z"
     }
   ]
 }
