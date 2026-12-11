@@ -1,0 +1,20 @@
+{
+  "students": [
+    {
+      "student_id": 1001,
+      "first_name": "Mona",
+      "last_name": "Ali",
+      "email": "mona.ali@example.edu",
+      "department": "Computer Science",
+      "updated_at": "2026-12-01T09:00:00"
+    },
+    {
+      "student_id": 1002,
+      "first_name": "Omar",
+      "last_name": "Hassan",
+      "email": "omar.hassan@example.edu",
+      "department": "Information Systems",
+      "updated_at": "2026-12-02T10:30:00"
+    }
+  ]
+}
