@@ -1,76 +1,58 @@
 # Smart University Data Warehouse
 
-A starter implementation of a university data warehouse using **SQL Server**, **Python**, and **JSON**. It demonstrates a dimensional (star-schema) model, incremental ingestion, data-quality checks, duplicate detection, ETL error logging, data lineage, and an optional SCD Type 2 pattern for student dimensions.
+A Python + SQL Server + JSON data warehouse foundation for integrating **students, courses, enrollments, attendance, payments, and exam results**. The project scope is ETL and data governance; AI and analytics are not included.
 
 ## Architecture
+JSON source feeds -> Python ETL -> validation + duplicate detection -> SQL Server staging -> dimensional warehouse model. Each batch writes an error log, lineage record, and source/entity watermark.
 
-```text
-JSON / source extracts
-        |
-        v
- Python ETL (extract -> validate -> normalize -> load)
-        |                         |
-        |                         +--> ETL error log
-        |                         +--> data lineage
-        v
- SQL Server staging tables
-        |
-        v
- Star schema (dw dimensions + facts)
-```
+## Repository structure
+- `sql/01_create_database_objects.sql`: staging, Star Schema dimensions/facts, error log, lineage, and watermark tables.
+- `src/etl.py`: entity-aware JSON ingestion with validation, hashing, incremental watermark filtering, and transactional audit writes.
+- `management/data_quality/`: reusable validation and duplicate-detection rules.
+- `sample_data/`: synthetic JSON examples for each feed.
+- `tests/`: offline unit tests.
+- `docs/data_model.md`: table grains, governance, incremental contract, and SCD2 approval gate.
+- `config/settings.example.json`: non-secret SQL Server settings template.
 
-## Repository layout
-
-- `config/settings.example.json` — non-secret configuration template.
-- `sql/01_create_database_objects.sql` — schemas, staging, dimensions, facts, audit tables.
-- `sql/02_scd_type2.sql` — SCD Type 2 example for `dw.Dim_Student`.
-- `src/` — configuration, validation, SQL access, lineage, and ETL orchestration.
-- `sample_data/` — small synthetic JSON input files.
-- `tests/` — unit tests for validation and duplicate detection.
-
-## Quick start
-
-1. Install Python 3.10+ and SQL Server.
-2. Create a virtual environment and install dependencies:
+## Setup
+1. Install Python 3.10+, SQL Server, and the Microsoft ODBC Driver 18 for SQL Server.
+2. Create and activate a virtual environment:
    ```bash
    python -m venv .venv
-   # Windows: .venv\\Scripts\\activate
+   # Windows PowerShell: .venv\\Scripts\\Activate.ps1
    # macOS/Linux: source .venv/bin/activate
    pip install -r requirements.txt
    ```
-3. Copy `config/settings.example.json` to `config/settings.json` and update the server/database values. Do not commit passwords or tokens.
-4. Run the SQL scripts in order in SQL Server Management Studio:
-   - `sql/01_create_database_objects.sql`
-   - `sql/02_scd_type2.sql`
-5. Set `WAREHOUSE_CONFIG=config/settings.json` and run:
+3. Copy `config/settings.example.json` to `config/settings.json`; set server/database. Prefer Windows Integrated Authentication. Never commit local settings or secrets.
+4. Run `sql/01_create_database_objects.sql` in the target SQL Server database.
+5. Run one feed at a time:
    ```bash
-   python -m src.etl --input sample_data/students.json --source-name student-json
+   python -m src.etl --entity student --input sample_data/students.json
+   python -m src.etl --entity course --input sample_data/courses.json
+   python -m src.etl --entity enrollment --input sample_data/enrollments.json
+   python -m src.etl --entity attendance --input sample_data/attendance.json
+   python -m src.etl --entity payment --input sample_data/payments.json
+   python -m src.etl --entity exam_result --input sample_data/exam_results.json
    ```
+   Each JSON file may be a list of objects or an object with the matching collection key (for example `{"students":[...]}`).
 
-## Data contract
+## Source field contract
+All feeds require stable business IDs. Provide optional `updated_at` as an ISO-8601 timestamp to support incremental extraction. The loader stores a watermark per source and entity after a successful transaction. Records without `updated_at` are accepted as snapshot rows; stable hashes make unchanged replays idempotent.
 
-The sample student JSON expects records with `student_id`, `first_name`, `last_name`, `email`, `department`, and optional `updated_at`. The examples are synthetic; replace them with approved university source extracts and map their real columns before production use.
+## Data quality
+- Required-field checks for every entity.
+- Student email format; valid ISO dates; numeric credits/payment/score checks; non-negative payments; exam score range.
+- Duplicate business IDs are rejected within each input batch and recorded.
+- Unchanged records are not reinserted into staging because of the source/business-key/hash unique key.
+- Rejected rows and batch counts are persisted in `audit.ETL_ErrorLog` and `audit.Data_Lineage`.
 
-## Quality and operational behavior
-
-- Required-field and email-format validation.
-- Duplicate detection by business key (`student_id`).
-- Invalid records are written to `audit.ETL_ErrorLog` when SQL Server is configured.
-- Successful source batches are recorded in `audit.Data_Lineage`.
-- Staging loads are keyed by source business IDs; warehouse dimension/fact loading should be extended to match the university's approved database design.
-- SCD Type 2 is provided as a separate SQL pattern. Confirm business rules and the existing dimension schema before enabling it.
-
-## Security
-
-- No real credentials are included.
-- Keep `config/settings.json`, `.env`, exports, and production data out of Git.
-- Use a least-privilege SQL Server account and rotate any credential that has been exposed.
-- Prefer Windows Integrated Authentication or a managed secret store where available.
+## SCD Type 2 approval gate
+Student history preservation is a project requirement, but the Database Design owner must first approve the student business key, tracked attributes, effective-date rules, late-arriving updates, and historical fact lookup. Therefore no SCD2 load script is enabled in this branch yet.
 
 ## Tests
-
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-This is a clean, extensible project baseline—not a claim that it is already connected to or approved against a university production database. Validate table mappings, retention rules, and SCD2 policy with the database-design owner before deployment.
+## Important deployment note
+This is an implementation baseline using synthetic sample records. It has not been connected to the university's real source systems or run against your SQL Server instance. Confirm source column mappings, status values, foreign-key business rules, retention/privacy requirements, and database design before production use.
