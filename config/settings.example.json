@@ -1,0 +1,15 @@
+{
+  "sql_server": {
+    "driver": "ODBC Driver 18 for SQL Server",
+    "server": "localhost",
+    "database": "SmartUniversityDW",
+    "trusted_connection": true,
+    "username": "",
+    "password": "",
+    "trust_server_certificate": true
+  },
+  "etl": {
+    "batch_size": 500,
+    "source_system": "student-json"
+  }
+}
