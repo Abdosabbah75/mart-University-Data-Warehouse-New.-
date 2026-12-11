@@ -1,88 +1,1588 @@
 {
   "exam_results": [
     {
-      "exam_result_id": "EX-4001",
+      "exam_result_id": "EX-04001",
       "student_id": "1001",
       "course_id": "CS101",
       "exam_name": "Midterm",
       "exam_date": "2026-11-05",
-      "score": 65,
+      "score": 55,
       "max_score": 100,
       "updated_at": "2026-11-05T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4002",
+      "exam_result_id": "EX-04002",
       "student_id": "1002",
       "course_id": "CS202",
       "exam_name": "Quiz 1",
       "exam_date": "2026-11-06",
-      "score": 72,
+      "score": 68,
       "max_score": 100,
       "updated_at": "2026-11-06T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4003",
+      "exam_result_id": "EX-04003",
       "student_id": "1003",
       "course_id": "DB201",
       "exam_name": "Midterm",
       "exam_date": "2026-11-07",
-      "score": 79,
+      "score": 81,
       "max_score": 100,
       "updated_at": "2026-11-07T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4004",
+      "exam_result_id": "EX-04004",
       "student_id": "1004",
       "course_id": "IS210",
       "exam_name": "Quiz 1",
       "exam_date": "2026-11-08",
-      "score": 86,
+      "score": 94,
       "max_score": 100,
       "updated_at": "2026-11-08T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4005",
+      "exam_result_id": "EX-04005",
       "student_id": "1005",
       "course_id": "IS305",
       "exam_name": "Midterm",
       "exam_date": "2026-11-09",
-      "score": 93,
+      "score": 61,
       "max_score": 100,
       "updated_at": "2026-11-09T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4006",
+      "exam_result_id": "EX-04006",
       "student_id": "1006",
       "course_id": "BUS110",
       "exam_name": "Quiz 1",
       "exam_date": "2026-11-10",
-      "score": 100,
+      "score": 74,
       "max_score": 100,
       "updated_at": "2026-11-10T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4007",
+      "exam_result_id": "EX-04007",
       "student_id": "1007",
       "course_id": "CS101",
       "exam_name": "Midterm",
       "exam_date": "2026-11-11",
-      "score": 71,
+      "score": 87,
       "max_score": 100,
       "updated_at": "2026-11-11T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4008",
+      "exam_result_id": "EX-04008",
       "student_id": "1008",
       "course_id": "CS202",
       "exam_name": "Quiz 1",
       "exam_date": "2026-11-12",
-      "score": 78,
+      "score": 100,
       "max_score": 100,
       "updated_at": "2026-11-12T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4009",
+      "exam_result_id": "EX-04009",
       "student_id": "1009",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04010",
+      "student_id": "1010",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04011",
+      "student_id": "1011",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04012",
+      "student_id": "1012",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04013",
+      "student_id": "1013",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04014",
+      "student_id": "1014",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04015",
+      "student_id": "1015",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04016",
+      "student_id": "1016",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04017",
+      "student_id": "1017",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04018",
+      "student_id": "1018",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04019",
+      "student_id": "1019",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04020",
+      "student_id": "1020",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04021",
+      "student_id": "1021",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04022",
+      "student_id": "1022",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04023",
+      "student_id": "1023",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04024",
+      "student_id": "1024",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04025",
+      "student_id": "1025",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04026",
+      "student_id": "1026",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04027",
+      "student_id": "1027",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04028",
+      "student_id": "1028",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04029",
+      "student_id": "1029",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04030",
+      "student_id": "1030",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04031",
+      "student_id": "1031",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04032",
+      "student_id": "1032",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04033",
+      "student_id": "1033",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04034",
+      "student_id": "1034",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04035",
+      "student_id": "1035",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04036",
+      "student_id": "1036",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04037",
+      "student_id": "1037",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04038",
+      "student_id": "1038",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04039",
+      "student_id": "1039",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04040",
+      "student_id": "1040",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04041",
+      "student_id": "1041",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04042",
+      "student_id": "1042",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04043",
+      "student_id": "1043",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04044",
+      "student_id": "1044",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04045",
+      "student_id": "1045",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04046",
+      "student_id": "1046",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04047",
+      "student_id": "1047",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04048",
+      "student_id": "1048",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04049",
+      "student_id": "1049",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04050",
+      "student_id": "1050",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04051",
+      "student_id": "1051",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04052",
+      "student_id": "1052",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04053",
+      "student_id": "1053",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04054",
+      "student_id": "1054",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04055",
+      "student_id": "1055",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04056",
+      "student_id": "1056",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04057",
+      "student_id": "1057",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04058",
+      "student_id": "1058",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04059",
+      "student_id": "1059",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04060",
+      "student_id": "1060",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04061",
+      "student_id": "1061",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04062",
+      "student_id": "1062",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04063",
+      "student_id": "1063",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04064",
+      "student_id": "1064",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04065",
+      "student_id": "1065",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04066",
+      "student_id": "1066",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04067",
+      "student_id": "1067",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04068",
+      "student_id": "1068",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04069",
+      "student_id": "1069",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04070",
+      "student_id": "1070",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04071",
+      "student_id": "1071",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04072",
+      "student_id": "1072",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04073",
+      "student_id": "1073",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04074",
+      "student_id": "1074",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04075",
+      "student_id": "1075",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04076",
+      "student_id": "1076",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04077",
+      "student_id": "1077",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04078",
+      "student_id": "1078",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04079",
+      "student_id": "1079",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04080",
+      "student_id": "1080",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04081",
+      "student_id": "1081",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04082",
+      "student_id": "1082",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04083",
+      "student_id": "1083",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04084",
+      "student_id": "1084",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04085",
+      "student_id": "1085",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04086",
+      "student_id": "1086",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04087",
+      "student_id": "1087",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04088",
+      "student_id": "1088",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04089",
+      "student_id": "1089",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04090",
+      "student_id": "1090",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04091",
+      "student_id": "1091",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04092",
+      "student_id": "1092",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04093",
+      "student_id": "1093",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04094",
+      "student_id": "1094",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04095",
+      "student_id": "1095",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04096",
+      "student_id": "1096",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04097",
+      "student_id": "1097",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04098",
+      "student_id": "1098",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04099",
+      "student_id": "1099",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04100",
+      "student_id": "1100",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04101",
+      "student_id": "1101",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04102",
+      "student_id": "1102",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04103",
+      "student_id": "1103",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04104",
+      "student_id": "1104",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04105",
+      "student_id": "1105",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04106",
+      "student_id": "1106",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04107",
+      "student_id": "1107",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04108",
+      "student_id": "1108",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04109",
+      "student_id": "1109",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04110",
+      "student_id": "1110",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04111",
+      "student_id": "1111",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04112",
+      "student_id": "1112",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04113",
+      "student_id": "1113",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04114",
+      "student_id": "1114",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04115",
+      "student_id": "1115",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04116",
+      "student_id": "1116",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04117",
+      "student_id": "1117",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04118",
+      "student_id": "1118",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04119",
+      "student_id": "1119",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04120",
+      "student_id": "1120",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04121",
+      "student_id": "1121",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04122",
+      "student_id": "1122",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04123",
+      "student_id": "1123",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04124",
+      "student_id": "1124",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04125",
+      "student_id": "1125",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04126",
+      "student_id": "1126",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04127",
+      "student_id": "1127",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04128",
+      "student_id": "1128",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04129",
+      "student_id": "1129",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04130",
+      "student_id": "1130",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04131",
+      "student_id": "1131",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04132",
+      "student_id": "1132",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04133",
+      "student_id": "1133",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04134",
+      "student_id": "1134",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04135",
+      "student_id": "1135",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04136",
+      "student_id": "1136",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04137",
+      "student_id": "1137",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04138",
+      "student_id": "1138",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04139",
+      "student_id": "1139",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04140",
+      "student_id": "1140",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04141",
+      "student_id": "1141",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04142",
+      "student_id": "1142",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04143",
+      "student_id": "1143",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04144",
+      "student_id": "1144",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04145",
+      "student_id": "1145",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04146",
+      "student_id": "1146",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04147",
+      "student_id": "1147",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04148",
+      "student_id": "1148",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04149",
+      "student_id": "1149",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04150",
+      "student_id": "1150",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04151",
+      "student_id": "1151",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04152",
+      "student_id": "1152",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04153",
+      "student_id": "1153",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04154",
+      "student_id": "1154",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04155",
+      "student_id": "1155",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04156",
+      "student_id": "1156",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04157",
+      "student_id": "1157",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04158",
+      "student_id": "1158",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04159",
+      "student_id": "1159",
       "course_id": "DB201",
       "exam_name": "Midterm",
       "exam_date": "2026-11-13",
@@ -91,34 +1591,5414 @@
       "updated_at": "2026-11-13T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4010",
-      "student_id": "1010",
+      "exam_result_id": "EX-04160",
+      "student_id": "1160",
       "course_id": "IS210",
       "exam_name": "Quiz 1",
       "exam_date": "2026-11-14",
-      "score": 92,
+      "score": 98,
       "max_score": 100,
       "updated_at": "2026-11-14T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4011",
-      "student_id": "1011",
+      "exam_result_id": "EX-04161",
+      "student_id": "1161",
       "course_id": "IS305",
       "exam_name": "Midterm",
       "exam_date": "2026-11-15",
-      "score": 99,
+      "score": 65,
       "max_score": 100,
       "updated_at": "2026-11-15T14:00:00Z"
     },
     {
-      "exam_result_id": "EX-4012",
-      "student_id": "1012",
+      "exam_result_id": "EX-04162",
+      "student_id": "1162",
       "course_id": "BUS110",
       "exam_name": "Quiz 1",
       "exam_date": "2026-11-16",
-      "score": 70,
+      "score": 78,
       "max_score": 100,
       "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04163",
+      "student_id": "1163",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04164",
+      "student_id": "1164",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04165",
+      "student_id": "1165",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04166",
+      "student_id": "1166",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04167",
+      "student_id": "1167",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04168",
+      "student_id": "1168",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04169",
+      "student_id": "1169",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04170",
+      "student_id": "1170",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04171",
+      "student_id": "1171",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04172",
+      "student_id": "1172",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04173",
+      "student_id": "1173",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04174",
+      "student_id": "1174",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04175",
+      "student_id": "1175",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04176",
+      "student_id": "1176",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04177",
+      "student_id": "1177",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04178",
+      "student_id": "1178",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04179",
+      "student_id": "1179",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04180",
+      "student_id": "1180",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04181",
+      "student_id": "1181",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04182",
+      "student_id": "1182",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04183",
+      "student_id": "1183",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04184",
+      "student_id": "1184",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04185",
+      "student_id": "1185",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04186",
+      "student_id": "1186",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04187",
+      "student_id": "1187",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04188",
+      "student_id": "1188",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04189",
+      "student_id": "1189",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04190",
+      "student_id": "1190",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04191",
+      "student_id": "1191",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04192",
+      "student_id": "1192",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04193",
+      "student_id": "1193",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04194",
+      "student_id": "1194",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04195",
+      "student_id": "1195",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04196",
+      "student_id": "1196",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04197",
+      "student_id": "1197",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04198",
+      "student_id": "1198",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04199",
+      "student_id": "1199",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04200",
+      "student_id": "1200",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04201",
+      "student_id": "1201",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04202",
+      "student_id": "1202",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04203",
+      "student_id": "1203",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04204",
+      "student_id": "1204",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04205",
+      "student_id": "1205",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04206",
+      "student_id": "1206",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04207",
+      "student_id": "1207",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04208",
+      "student_id": "1208",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04209",
+      "student_id": "1209",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04210",
+      "student_id": "1210",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04211",
+      "student_id": "1211",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04212",
+      "student_id": "1212",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04213",
+      "student_id": "1213",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04214",
+      "student_id": "1214",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04215",
+      "student_id": "1215",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04216",
+      "student_id": "1216",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04217",
+      "student_id": "1217",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04218",
+      "student_id": "1218",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04219",
+      "student_id": "1219",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04220",
+      "student_id": "1220",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04221",
+      "student_id": "1221",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04222",
+      "student_id": "1222",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04223",
+      "student_id": "1223",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04224",
+      "student_id": "1224",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04225",
+      "student_id": "1225",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04226",
+      "student_id": "1226",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04227",
+      "student_id": "1227",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04228",
+      "student_id": "1228",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04229",
+      "student_id": "1229",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04230",
+      "student_id": "1230",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04231",
+      "student_id": "1231",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04232",
+      "student_id": "1232",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04233",
+      "student_id": "1233",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04234",
+      "student_id": "1234",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04235",
+      "student_id": "1235",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04236",
+      "student_id": "1236",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04237",
+      "student_id": "1237",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04238",
+      "student_id": "1238",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04239",
+      "student_id": "1239",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04240",
+      "student_id": "1240",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04241",
+      "student_id": "1241",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04242",
+      "student_id": "1242",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04243",
+      "student_id": "1243",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04244",
+      "student_id": "1244",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04245",
+      "student_id": "1245",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04246",
+      "student_id": "1246",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04247",
+      "student_id": "1247",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04248",
+      "student_id": "1248",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04249",
+      "student_id": "1249",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04250",
+      "student_id": "1250",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04251",
+      "student_id": "1251",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04252",
+      "student_id": "1252",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04253",
+      "student_id": "1253",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04254",
+      "student_id": "1254",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04255",
+      "student_id": "1255",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04256",
+      "student_id": "1256",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04257",
+      "student_id": "1257",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04258",
+      "student_id": "1258",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04259",
+      "student_id": "1259",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04260",
+      "student_id": "1260",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04261",
+      "student_id": "1261",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04262",
+      "student_id": "1262",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04263",
+      "student_id": "1263",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04264",
+      "student_id": "1264",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04265",
+      "student_id": "1265",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04266",
+      "student_id": "1266",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04267",
+      "student_id": "1267",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04268",
+      "student_id": "1268",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04269",
+      "student_id": "1269",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04270",
+      "student_id": "1270",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04271",
+      "student_id": "1271",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04272",
+      "student_id": "1272",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04273",
+      "student_id": "1273",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04274",
+      "student_id": "1274",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04275",
+      "student_id": "1275",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04276",
+      "student_id": "1276",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04277",
+      "student_id": "1277",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04278",
+      "student_id": "1278",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04279",
+      "student_id": "1279",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04280",
+      "student_id": "1280",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04281",
+      "student_id": "1281",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04282",
+      "student_id": "1282",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04283",
+      "student_id": "1283",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04284",
+      "student_id": "1284",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04285",
+      "student_id": "1285",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04286",
+      "student_id": "1286",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04287",
+      "student_id": "1287",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04288",
+      "student_id": "1288",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04289",
+      "student_id": "1289",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04290",
+      "student_id": "1290",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04291",
+      "student_id": "1291",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04292",
+      "student_id": "1292",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04293",
+      "student_id": "1293",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04294",
+      "student_id": "1294",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04295",
+      "student_id": "1295",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04296",
+      "student_id": "1296",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04297",
+      "student_id": "1297",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04298",
+      "student_id": "1298",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04299",
+      "student_id": "1299",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04300",
+      "student_id": "1300",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04301",
+      "student_id": "1301",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04302",
+      "student_id": "1302",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04303",
+      "student_id": "1303",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04304",
+      "student_id": "1304",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04305",
+      "student_id": "1305",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04306",
+      "student_id": "1306",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04307",
+      "student_id": "1307",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04308",
+      "student_id": "1308",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04309",
+      "student_id": "1309",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04310",
+      "student_id": "1310",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04311",
+      "student_id": "1311",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04312",
+      "student_id": "1312",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04313",
+      "student_id": "1313",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04314",
+      "student_id": "1314",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04315",
+      "student_id": "1315",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04316",
+      "student_id": "1316",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04317",
+      "student_id": "1317",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04318",
+      "student_id": "1318",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04319",
+      "student_id": "1319",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04320",
+      "student_id": "1320",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04321",
+      "student_id": "1321",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04322",
+      "student_id": "1322",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04323",
+      "student_id": "1323",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04324",
+      "student_id": "1324",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04325",
+      "student_id": "1325",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04326",
+      "student_id": "1326",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04327",
+      "student_id": "1327",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04328",
+      "student_id": "1328",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04329",
+      "student_id": "1329",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04330",
+      "student_id": "1330",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04331",
+      "student_id": "1331",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04332",
+      "student_id": "1332",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04333",
+      "student_id": "1333",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04334",
+      "student_id": "1334",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04335",
+      "student_id": "1335",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04336",
+      "student_id": "1336",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04337",
+      "student_id": "1337",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04338",
+      "student_id": "1338",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04339",
+      "student_id": "1339",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04340",
+      "student_id": "1340",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04341",
+      "student_id": "1341",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04342",
+      "student_id": "1342",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04343",
+      "student_id": "1343",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04344",
+      "student_id": "1344",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04345",
+      "student_id": "1345",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04346",
+      "student_id": "1346",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04347",
+      "student_id": "1347",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04348",
+      "student_id": "1348",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04349",
+      "student_id": "1349",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04350",
+      "student_id": "1350",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04351",
+      "student_id": "1351",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04352",
+      "student_id": "1352",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04353",
+      "student_id": "1353",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04354",
+      "student_id": "1354",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04355",
+      "student_id": "1355",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04356",
+      "student_id": "1356",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04357",
+      "student_id": "1357",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04358",
+      "student_id": "1358",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04359",
+      "student_id": "1359",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04360",
+      "student_id": "1360",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04361",
+      "student_id": "1361",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04362",
+      "student_id": "1362",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04363",
+      "student_id": "1363",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04364",
+      "student_id": "1364",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04365",
+      "student_id": "1365",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04366",
+      "student_id": "1366",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04367",
+      "student_id": "1367",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04368",
+      "student_id": "1368",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04369",
+      "student_id": "1369",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04370",
+      "student_id": "1370",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04371",
+      "student_id": "1371",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04372",
+      "student_id": "1372",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04373",
+      "student_id": "1373",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04374",
+      "student_id": "1374",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04375",
+      "student_id": "1375",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04376",
+      "student_id": "1376",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04377",
+      "student_id": "1377",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04378",
+      "student_id": "1378",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04379",
+      "student_id": "1379",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04380",
+      "student_id": "1380",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04381",
+      "student_id": "1381",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04382",
+      "student_id": "1382",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04383",
+      "student_id": "1383",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04384",
+      "student_id": "1384",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04385",
+      "student_id": "1385",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04386",
+      "student_id": "1386",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04387",
+      "student_id": "1387",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04388",
+      "student_id": "1388",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04389",
+      "student_id": "1389",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04390",
+      "student_id": "1390",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04391",
+      "student_id": "1391",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04392",
+      "student_id": "1392",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04393",
+      "student_id": "1393",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04394",
+      "student_id": "1394",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04395",
+      "student_id": "1395",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04396",
+      "student_id": "1396",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04397",
+      "student_id": "1397",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04398",
+      "student_id": "1398",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04399",
+      "student_id": "1399",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04400",
+      "student_id": "1400",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04401",
+      "student_id": "1401",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04402",
+      "student_id": "1402",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04403",
+      "student_id": "1403",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04404",
+      "student_id": "1404",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04405",
+      "student_id": "1405",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04406",
+      "student_id": "1406",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04407",
+      "student_id": "1407",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04408",
+      "student_id": "1408",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04409",
+      "student_id": "1409",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04410",
+      "student_id": "1410",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04411",
+      "student_id": "1411",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04412",
+      "student_id": "1412",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04413",
+      "student_id": "1413",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04414",
+      "student_id": "1414",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04415",
+      "student_id": "1415",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04416",
+      "student_id": "1416",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04417",
+      "student_id": "1417",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04418",
+      "student_id": "1418",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04419",
+      "student_id": "1419",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04420",
+      "student_id": "1420",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04421",
+      "student_id": "1421",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04422",
+      "student_id": "1422",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04423",
+      "student_id": "1423",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04424",
+      "student_id": "1424",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04425",
+      "student_id": "1425",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04426",
+      "student_id": "1426",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04427",
+      "student_id": "1427",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04428",
+      "student_id": "1428",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04429",
+      "student_id": "1429",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04430",
+      "student_id": "1430",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04431",
+      "student_id": "1431",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04432",
+      "student_id": "1432",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04433",
+      "student_id": "1433",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04434",
+      "student_id": "1434",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04435",
+      "student_id": "1435",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04436",
+      "student_id": "1436",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04437",
+      "student_id": "1437",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04438",
+      "student_id": "1438",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04439",
+      "student_id": "1439",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04440",
+      "student_id": "1440",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04441",
+      "student_id": "1441",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04442",
+      "student_id": "1442",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04443",
+      "student_id": "1443",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04444",
+      "student_id": "1444",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04445",
+      "student_id": "1445",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04446",
+      "student_id": "1446",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04447",
+      "student_id": "1447",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04448",
+      "student_id": "1448",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04449",
+      "student_id": "1449",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04450",
+      "student_id": "1450",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04451",
+      "student_id": "1451",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04452",
+      "student_id": "1452",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04453",
+      "student_id": "1453",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04454",
+      "student_id": "1454",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04455",
+      "student_id": "1455",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04456",
+      "student_id": "1456",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04457",
+      "student_id": "1457",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04458",
+      "student_id": "1458",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04459",
+      "student_id": "1459",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04460",
+      "student_id": "1460",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04461",
+      "student_id": "1461",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04462",
+      "student_id": "1462",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04463",
+      "student_id": "1463",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04464",
+      "student_id": "1464",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04465",
+      "student_id": "1465",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04466",
+      "student_id": "1466",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04467",
+      "student_id": "1467",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04468",
+      "student_id": "1468",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04469",
+      "student_id": "1469",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04470",
+      "student_id": "1470",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04471",
+      "student_id": "1471",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04472",
+      "student_id": "1472",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04473",
+      "student_id": "1473",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04474",
+      "student_id": "1474",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04475",
+      "student_id": "1475",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04476",
+      "student_id": "1476",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04477",
+      "student_id": "1477",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04478",
+      "student_id": "1478",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04479",
+      "student_id": "1479",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04480",
+      "student_id": "1480",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04481",
+      "student_id": "1481",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04482",
+      "student_id": "1482",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04483",
+      "student_id": "1483",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04484",
+      "student_id": "1484",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04485",
+      "student_id": "1485",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04486",
+      "student_id": "1486",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04487",
+      "student_id": "1487",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04488",
+      "student_id": "1488",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04489",
+      "student_id": "1489",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04490",
+      "student_id": "1490",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04491",
+      "student_id": "1491",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04492",
+      "student_id": "1492",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04493",
+      "student_id": "1493",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04494",
+      "student_id": "1494",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04495",
+      "student_id": "1495",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04496",
+      "student_id": "1496",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04497",
+      "student_id": "1497",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04498",
+      "student_id": "1498",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04499",
+      "student_id": "1499",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04500",
+      "student_id": "1500",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04501",
+      "student_id": "1501",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04502",
+      "student_id": "1502",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04503",
+      "student_id": "1503",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04504",
+      "student_id": "1504",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04505",
+      "student_id": "1505",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04506",
+      "student_id": "1506",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04507",
+      "student_id": "1507",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04508",
+      "student_id": "1508",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04509",
+      "student_id": "1509",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04510",
+      "student_id": "1510",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04511",
+      "student_id": "1511",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04512",
+      "student_id": "1512",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04513",
+      "student_id": "1513",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04514",
+      "student_id": "1514",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04515",
+      "student_id": "1515",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04516",
+      "student_id": "1516",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04517",
+      "student_id": "1517",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04518",
+      "student_id": "1518",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04519",
+      "student_id": "1519",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04520",
+      "student_id": "1520",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04521",
+      "student_id": "1521",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04522",
+      "student_id": "1522",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04523",
+      "student_id": "1523",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04524",
+      "student_id": "1524",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04525",
+      "student_id": "1525",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04526",
+      "student_id": "1526",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04527",
+      "student_id": "1527",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04528",
+      "student_id": "1528",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04529",
+      "student_id": "1529",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04530",
+      "student_id": "1530",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04531",
+      "student_id": "1531",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04532",
+      "student_id": "1532",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04533",
+      "student_id": "1533",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04534",
+      "student_id": "1534",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04535",
+      "student_id": "1535",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04536",
+      "student_id": "1536",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04537",
+      "student_id": "1537",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04538",
+      "student_id": "1538",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04539",
+      "student_id": "1539",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04540",
+      "student_id": "1540",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04541",
+      "student_id": "1541",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04542",
+      "student_id": "1542",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04543",
+      "student_id": "1543",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04544",
+      "student_id": "1544",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04545",
+      "student_id": "1545",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04546",
+      "student_id": "1546",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04547",
+      "student_id": "1547",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04548",
+      "student_id": "1548",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04549",
+      "student_id": "1549",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04550",
+      "student_id": "1550",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04551",
+      "student_id": "1551",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04552",
+      "student_id": "1552",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04553",
+      "student_id": "1553",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04554",
+      "student_id": "1554",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04555",
+      "student_id": "1555",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04556",
+      "student_id": "1556",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04557",
+      "student_id": "1557",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04558",
+      "student_id": "1558",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04559",
+      "student_id": "1559",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04560",
+      "student_id": "1560",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04561",
+      "student_id": "1561",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04562",
+      "student_id": "1562",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04563",
+      "student_id": "1563",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04564",
+      "student_id": "1564",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04565",
+      "student_id": "1565",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04566",
+      "student_id": "1566",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04567",
+      "student_id": "1567",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04568",
+      "student_id": "1568",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04569",
+      "student_id": "1569",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04570",
+      "student_id": "1570",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04571",
+      "student_id": "1571",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04572",
+      "student_id": "1572",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04573",
+      "student_id": "1573",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04574",
+      "student_id": "1574",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04575",
+      "student_id": "1575",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04576",
+      "student_id": "1576",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04577",
+      "student_id": "1577",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04578",
+      "student_id": "1578",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04579",
+      "student_id": "1579",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04580",
+      "student_id": "1580",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04581",
+      "student_id": "1581",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04582",
+      "student_id": "1582",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04583",
+      "student_id": "1583",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04584",
+      "student_id": "1584",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04585",
+      "student_id": "1585",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04586",
+      "student_id": "1586",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04587",
+      "student_id": "1587",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04588",
+      "student_id": "1588",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04589",
+      "student_id": "1589",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04590",
+      "student_id": "1590",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04591",
+      "student_id": "1591",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04592",
+      "student_id": "1592",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04593",
+      "student_id": "1593",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04594",
+      "student_id": "1594",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04595",
+      "student_id": "1595",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04596",
+      "student_id": "1596",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04597",
+      "student_id": "1597",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04598",
+      "student_id": "1598",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04599",
+      "student_id": "1599",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04600",
+      "student_id": "1600",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04601",
+      "student_id": "1601",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04602",
+      "student_id": "1602",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04603",
+      "student_id": "1603",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04604",
+      "student_id": "1604",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04605",
+      "student_id": "1605",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04606",
+      "student_id": "1606",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04607",
+      "student_id": "1607",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04608",
+      "student_id": "1608",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04609",
+      "student_id": "1609",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04610",
+      "student_id": "1610",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04611",
+      "student_id": "1611",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04612",
+      "student_id": "1612",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04613",
+      "student_id": "1613",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04614",
+      "student_id": "1614",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04615",
+      "student_id": "1615",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04616",
+      "student_id": "1616",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04617",
+      "student_id": "1617",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04618",
+      "student_id": "1618",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04619",
+      "student_id": "1619",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04620",
+      "student_id": "1620",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04621",
+      "student_id": "1621",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04622",
+      "student_id": "1622",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04623",
+      "student_id": "1623",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04624",
+      "student_id": "1624",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04625",
+      "student_id": "1625",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04626",
+      "student_id": "1626",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04627",
+      "student_id": "1627",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04628",
+      "student_id": "1628",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04629",
+      "student_id": "1629",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04630",
+      "student_id": "1630",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04631",
+      "student_id": "1631",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04632",
+      "student_id": "1632",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04633",
+      "student_id": "1633",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04634",
+      "student_id": "1634",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04635",
+      "student_id": "1635",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04636",
+      "student_id": "1636",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04637",
+      "student_id": "1637",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04638",
+      "student_id": "1638",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04639",
+      "student_id": "1639",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04640",
+      "student_id": "1640",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04641",
+      "student_id": "1641",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04642",
+      "student_id": "1642",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04643",
+      "student_id": "1643",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04644",
+      "student_id": "1644",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04645",
+      "student_id": "1645",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04646",
+      "student_id": "1646",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04647",
+      "student_id": "1647",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04648",
+      "student_id": "1648",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04649",
+      "student_id": "1649",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04650",
+      "student_id": "1650",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04651",
+      "student_id": "1651",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-05",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04652",
+      "student_id": "1652",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-06",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04653",
+      "student_id": "1653",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-07",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04654",
+      "student_id": "1654",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-08",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04655",
+      "student_id": "1655",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-09",
+      "score": 93,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04656",
+      "student_id": "1656",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-10",
+      "score": 60,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04657",
+      "student_id": "1657",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-11",
+      "score": 73,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04658",
+      "student_id": "1658",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-12",
+      "score": 86,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04659",
+      "student_id": "1659",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-13",
+      "score": 99,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04660",
+      "student_id": "1660",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-14",
+      "score": 66,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04661",
+      "student_id": "1661",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-15",
+      "score": 79,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04662",
+      "student_id": "1662",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-16",
+      "score": 92,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04663",
+      "student_id": "1663",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-17",
+      "score": 59,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04664",
+      "student_id": "1664",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-18",
+      "score": 72,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04665",
+      "student_id": "1665",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-19",
+      "score": 85,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04666",
+      "student_id": "1666",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-20",
+      "score": 98,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04667",
+      "student_id": "1667",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-21",
+      "score": 65,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04668",
+      "student_id": "1668",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-22",
+      "score": 78,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04669",
+      "student_id": "1669",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-23",
+      "score": 91,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04670",
+      "student_id": "1670",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-24",
+      "score": 58,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04671",
+      "student_id": "1671",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-25",
+      "score": 71,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04672",
+      "student_id": "1672",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-26",
+      "score": 84,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04673",
+      "student_id": "1673",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-27",
+      "score": 97,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04674",
+      "student_id": "1674",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-28",
+      "score": 64,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04675",
+      "student_id": "1675",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-29",
+      "score": 77,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04676",
+      "student_id": "1676",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-05",
+      "score": 90,
+      "max_score": 100,
+      "updated_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04677",
+      "student_id": "1677",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-06",
+      "score": 57,
+      "max_score": 100,
+      "updated_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04678",
+      "student_id": "1678",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-07",
+      "score": 70,
+      "max_score": 100,
+      "updated_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04679",
+      "student_id": "1679",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-08",
+      "score": 83,
+      "max_score": 100,
+      "updated_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04680",
+      "student_id": "1680",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-09",
+      "score": 96,
+      "max_score": 100,
+      "updated_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04681",
+      "student_id": "1681",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-10",
+      "score": 63,
+      "max_score": 100,
+      "updated_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04682",
+      "student_id": "1682",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-11",
+      "score": 76,
+      "max_score": 100,
+      "updated_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04683",
+      "student_id": "1683",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-12",
+      "score": 89,
+      "max_score": 100,
+      "updated_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04684",
+      "student_id": "1684",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-13",
+      "score": 56,
+      "max_score": 100,
+      "updated_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04685",
+      "student_id": "1685",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-14",
+      "score": 69,
+      "max_score": 100,
+      "updated_at": "2026-11-14T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04686",
+      "student_id": "1686",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-15",
+      "score": 82,
+      "max_score": 100,
+      "updated_at": "2026-11-15T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04687",
+      "student_id": "1687",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-16",
+      "score": 95,
+      "max_score": 100,
+      "updated_at": "2026-11-16T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04688",
+      "student_id": "1688",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-17",
+      "score": 62,
+      "max_score": 100,
+      "updated_at": "2026-11-17T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04689",
+      "student_id": "1689",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-18",
+      "score": 75,
+      "max_score": 100,
+      "updated_at": "2026-11-18T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04690",
+      "student_id": "1690",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-19",
+      "score": 88,
+      "max_score": 100,
+      "updated_at": "2026-11-19T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04691",
+      "student_id": "1691",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-20",
+      "score": 55,
+      "max_score": 100,
+      "updated_at": "2026-11-20T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04692",
+      "student_id": "1692",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-21",
+      "score": 68,
+      "max_score": 100,
+      "updated_at": "2026-11-21T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04693",
+      "student_id": "1693",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-22",
+      "score": 81,
+      "max_score": 100,
+      "updated_at": "2026-11-22T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04694",
+      "student_id": "1694",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-23",
+      "score": 94,
+      "max_score": 100,
+      "updated_at": "2026-11-23T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04695",
+      "student_id": "1695",
+      "course_id": "IS305",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-24",
+      "score": 61,
+      "max_score": 100,
+      "updated_at": "2026-11-24T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04696",
+      "student_id": "1696",
+      "course_id": "BUS110",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-25",
+      "score": 74,
+      "max_score": 100,
+      "updated_at": "2026-11-25T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04697",
+      "student_id": "1697",
+      "course_id": "CS101",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-26",
+      "score": 87,
+      "max_score": 100,
+      "updated_at": "2026-11-26T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04698",
+      "student_id": "1698",
+      "course_id": "CS202",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-27",
+      "score": 100,
+      "max_score": 100,
+      "updated_at": "2026-11-27T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04699",
+      "student_id": "1699",
+      "course_id": "DB201",
+      "exam_name": "Midterm",
+      "exam_date": "2026-11-28",
+      "score": 67,
+      "max_score": 100,
+      "updated_at": "2026-11-28T14:00:00Z"
+    },
+    {
+      "exam_result_id": "EX-04700",
+      "student_id": "1700",
+      "course_id": "IS210",
+      "exam_name": "Quiz 1",
+      "exam_date": "2026-11-29",
+      "score": 80,
+      "max_score": 100,
+      "updated_at": "2026-11-29T14:00:00Z"
     }
   ]
 }
