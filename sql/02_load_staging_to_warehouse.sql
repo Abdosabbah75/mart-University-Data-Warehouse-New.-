@@ -23,9 +23,11 @@ BEGIN
          @prevkey int,@currentkey int;
  DECLARE student_cursor CURSOR LOCAL FAST_FORWARD FOR
  SELECT s.StudentID,s.FirstName,s.LastName,s.Email,s.Department,
-        COALESCE(s.SourceUpdatedAt,s.LoadedAt),s.RecordHash
+        COALESCE(s.SourceUpdatedAt,s.LoadedAt),
+        CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(s.FirstName,'|',s.LastName,'|',ISNULL(s.Email,''),'|',ISNULL(s.Department,''))),2)
  FROM stg.Student s
- WHERE NOT EXISTS(SELECT 1 FROM dw.Dim_Student d WHERE d.StudentID=s.StudentID AND d.RowHash=s.RecordHash)
+ WHERE NOT EXISTS(SELECT 1 FROM dw.Dim_Student d WHERE d.StudentID=s.StudentID
+   AND d.RowHash=CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(s.FirstName,'|',s.LastName,'|',ISNULL(s.Email,''),'|',ISNULL(s.Department,''))),2))
  ORDER BY s.StudentID,COALESCE(s.SourceUpdatedAt,s.LoadedAt),s.StageID;
  OPEN student_cursor;
  FETCH NEXT FROM student_cursor INTO @sid,@fn,@ln,@email,@dept,@effective,@hash;
@@ -134,9 +136,24 @@ BEGIN
 
  /* Make unresolved business-key relationships visible instead of silently losing them. */
  INSERT INTO audit.ETL_ErrorLog(BatchID,SourceName,EntityName,RecordKey,ErrorType,ErrorMessage,RawRecord,ProcessName)
- SELECT s.BatchID,s.SourceSystem,'warehouse',s.EnrollmentID,'REFERENTIAL_INTEGRITY','Enrollment could not resolve student/course/date in the dimensional model',NULL,'dw.usp_LoadWarehouse'
+ SELECT s.BatchID,s.SourceSystem,'enrollment',s.EnrollmentID,'REFERENTIAL_INTEGRITY','Enrollment could not resolve student/course/date in the dimensional model',NULL,'dw.usp_LoadWarehouse'
  FROM stg.Enrollment s
  WHERE NOT EXISTS(SELECT 1 FROM dw.Fact_Enrollment f WHERE f.EnrollmentID=s.EnrollmentID)
  AND NOT EXISTS(SELECT 1 FROM audit.ETL_ErrorLog e WHERE e.BatchID=s.BatchID AND e.RecordKey=s.EnrollmentID AND e.ProcessName='dw.usp_LoadWarehouse');
+ INSERT INTO audit.ETL_ErrorLog(BatchID,SourceName,EntityName,RecordKey,ErrorType,ErrorMessage,RawRecord,ProcessName)
+ SELECT s.BatchID,s.SourceSystem,'attendance',s.AttendanceID,'REFERENTIAL_INTEGRITY','Attendance could not resolve student/course/date in the dimensional model',NULL,'dw.usp_LoadWarehouse'
+ FROM stg.Attendance s
+ WHERE NOT EXISTS(SELECT 1 FROM dw.Fact_Attendance f WHERE f.AttendanceID=s.AttendanceID)
+ AND NOT EXISTS(SELECT 1 FROM audit.ETL_ErrorLog e WHERE e.BatchID=s.BatchID AND e.RecordKey=s.AttendanceID AND e.ProcessName='dw.usp_LoadWarehouse');
+ INSERT INTO audit.ETL_ErrorLog(BatchID,SourceName,EntityName,RecordKey,ErrorType,ErrorMessage,RawRecord,ProcessName)
+ SELECT s.BatchID,s.SourceSystem,'payment',s.PaymentID,'REFERENTIAL_INTEGRITY','Payment could not resolve student/date in the dimensional model',NULL,'dw.usp_LoadWarehouse'
+ FROM stg.Payment s
+ WHERE NOT EXISTS(SELECT 1 FROM dw.Fact_Payment f WHERE f.PaymentID=s.PaymentID)
+ AND NOT EXISTS(SELECT 1 FROM audit.ETL_ErrorLog e WHERE e.BatchID=s.BatchID AND e.RecordKey=s.PaymentID AND e.ProcessName='dw.usp_LoadWarehouse');
+ INSERT INTO audit.ETL_ErrorLog(BatchID,SourceName,EntityName,RecordKey,ErrorType,ErrorMessage,RawRecord,ProcessName)
+ SELECT s.BatchID,s.SourceSystem,'exam_result',s.ExamResultID,'REFERENTIAL_INTEGRITY','Exam result could not resolve student/course/date in the dimensional model',NULL,'dw.usp_LoadWarehouse'
+ FROM stg.ExamResult s
+ WHERE NOT EXISTS(SELECT 1 FROM dw.Fact_ExamResult f WHERE f.ExamResultID=s.ExamResultID)
+ AND NOT EXISTS(SELECT 1 FROM audit.ETL_ErrorLog e WHERE e.BatchID=s.BatchID AND e.RecordKey=s.ExamResultID AND e.ProcessName='dw.usp_LoadWarehouse');
 END;
 GO
