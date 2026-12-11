@@ -21,7 +21,9 @@ if (-not (Get-Command python -ErrorAction SilentlyContinue)) {
 $server = [string]$sql.server
 $database = [string]$sql.database
 Write-Host "Creating database if it does not exist: $database"
-$createDb = "IF DB_ID(N'$($database.Replace("'","''"))') IS NULL CREATE DATABASE [$($database.Replace(']',']]'))];"
+$databaseLiteral = $database.Replace("'", "''")
+$databaseIdentifier = $database.Replace("]", "]]")
+$createDb = "IF DB_ID(N'$databaseLiteral') IS NULL CREATE DATABASE [$databaseIdentifier];"
 & sqlcmd -S $server -E -d master -b -Q $createDb
 if ($LASTEXITCODE -ne 0) { throw "Database creation/check failed." }
 
@@ -38,7 +40,7 @@ Write-Host "Installing Python dependency..."
 if ($LASTEXITCODE -ne 0) { throw "Python dependency installation failed." }
 
 Write-Host "Loading six sample feeds..."
-& powershell -NoProfile -ExecutionPolicy Bypass -File "scripts/run_sample_etl.ps1"
+& ".\\scripts\\run_sample_etl.ps1"
 if ($LASTEXITCODE -ne 0) { throw "Sample ETL failed." }
 
 Write-Host "Verifying warehouse counts and referential integrity..."
