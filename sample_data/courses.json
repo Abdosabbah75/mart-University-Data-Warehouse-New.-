@@ -1,1 +1,46 @@
-{"courses":[{"course_id":"CS101","course_name":"Introduction to Computing","department":"Computer Science","credits":3,"updated_at":"2026-09-01T08:00:00Z"},{"course_id":"DB201","course_name":"Database Systems","department":"Computer Science","credits":3,"updated_at":"2026-09-01T08:00:00Z"}]}
+{
+  "courses": [
+    {
+      "course_id": "CS101",
+      "course_name": "Introduction to Computing",
+      "department": "Computer Science",
+      "credits": 3,
+      "updated_at": "2026-08-01T09:00:00Z"
+    },
+    {
+      "course_id": "CS202",
+      "course_name": "Programming Fundamentals",
+      "department": "Computer Science",
+      "credits": 4,
+      "updated_at": "2026-08-01T09:01:00Z"
+    },
+    {
+      "course_id": "DB201",
+      "course_name": "Database Systems",
+      "department": "Computer Science",
+      "credits": 3,
+      "updated_at": "2026-08-01T09:02:00Z"
+    },
+    {
+      "course_id": "IS210",
+      "course_name": "Systems Analysis",
+      "department": "Information Systems",
+      "credits": 3,
+      "updated_at": "2026-08-01T09:03:00Z"
+    },
+    {
+      "course_id": "IS305",
+      "course_name": "Data Management",
+      "department": "Information Systems",
+      "credits": 3,
+      "updated_at": "2026-08-01T09:04:00Z"
+    },
+    {
+      "course_id": "BUS110",
+      "course_name": "Principles of Management",
+      "department": "Business",
+      "credits": 2,
+      "updated_at": "2026-08-01T09:05:00Z"
+    }
+  ]
+}
