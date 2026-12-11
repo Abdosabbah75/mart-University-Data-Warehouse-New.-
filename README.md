@@ -10,7 +10,8 @@ JSON source feeds -> Python ingestion -> validation + duplicate detection -> SQL
 - `sql/02_load_staging_to_warehouse.sql`: idempotent stored procedure that loads dimensions and facts and resolves student history at event time.
 - `src/etl.py`: JSON ingestion, validation, SHA-256 hashing, staging, audit, and warehouse-load orchestration.
 - `management/data_quality/`: reusable validation and duplicate detection.
-- `sample_data/`: synthetic source feeds for all six entities.
+- `sample_data/`: linked synthetic feeds (12 students, 6 courses, 12 enrollments, 24 attendance events, 12 payments, 12 exam results); see `sample_data/README.md`.
+- `scripts/run_sample_etl.ps1`: runs all six sample feeds in dependency order.
 - `tests/`: offline Python unit tests.
 - `docs/data_model.md`: fact grains, SCD2 policy, and operational contract.
 
@@ -24,7 +25,11 @@ JSON source feeds -> Python ingestion -> validation + duplicate detection -> SQL
    ```
 3. Copy `config/settings.example.json` to `config/settings.json`. Set SQL Server and database details. Prefer Windows Integrated Authentication. Never commit local credentials.
 4. In the target SQL Server database, execute `sql/01_create_database_objects.sql` and then `sql/02_load_staging_to_warehouse.sql`, in that order.
-5. Load each feed:
+5. Load all sample feeds in one command from PowerShell:
+   ```powershell
+   .\\scripts\\run_sample_etl.ps1
+   ```
+   Or load individual feeds manually:
    ```bash
    python -m src.etl --entity student --input sample_data/students.json
    python -m src.etl --entity course --input sample_data/courses.json
