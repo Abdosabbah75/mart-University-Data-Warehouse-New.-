@@ -1,23 +1,32 @@
 # Smart University Data Warehouse - Data Model
 
-## Scope
-Integrate students, courses, enrollments, attendance, payments, and exam results using SQL Server, Python, JSON, and a Star Schema. AI and analytics layers are outside this project's scope.
+## Scope and architecture
+Integrate students, courses, enrollments, attendance, payments, and exam results using JSON feeds, Python ETL, SQL Server staging, and a Star Schema. AI/ML and analytics are outside scope.
 
-## Staging
-The `stg` schema contains Student, Course, Enrollment, Attendance, Payment, and ExamResult landing tables. Rows carry source system, source update time, ETL batch ID, SHA-256 record hash, and load timestamp. A source/business-key/hash uniqueness constraint makes unchanged replays idempotent.
+## Staging contract
+Each staging row stores source system, source update timestamp, batch ID, SHA-256 hash, and load timestamp. A unique key over business ID, source, and hash prevents unchanged replay insertion. The ETL re-scans input feeds and relies on this idempotency key rather than dropping older timestamps behind a high watermark; this allows late-arriving source versions to be considered.
 
-## Star schema and fact grain
-Dimensions: `Dim_Student`, `Dim_Course`, `Dim_Date`, `Dim_Department`.
+## Dimensions
+- `Dim_Student`: SCD Type 2. Business key: `StudentID`. Tracked attributes: first name, last name, email, department. `EffectiveFrom` is inclusive; `EffectiveTo` is exclusive; null end means open-ended; exactly one row per business key is current. Source `updated_at` is preferred, otherwise staging load time is used. Late-arriving versions are inserted into their source-time interval where a later version exists.
+- `Dim_Course`: Type 1 overwrite of descriptive attributes.
+- `Dim_Date`: integer YYYYMMDD key with calendar attributes.
+- `Dim_Department`: conformed department lookup.
+
+## Fact grain
 - `Fact_Enrollment`: one row per enrollment identifier.
 - `Fact_Attendance`: one row per attendance event identifier.
 - `Fact_Payment`: one row per payment transaction identifier.
 - `Fact_ExamResult`: one row per student exam-result identifier.
 
+Student surrogate keys are looked up against the event date so historical facts retain the correct student dimension version. Fact rows are inserted idempotently by their source business identifiers.
+
 ## Governance
-`audit.ETL_ErrorLog` captures batch, source, entity, record key, error type/message, raw record, time, and process. `audit.Data_Lineage` captures source/accepted/rejected/duplicate counts per batch. `audit.ETL_Watermark` stores the last successful source update timestamp by source and entity.
+`audit.ETL_ErrorLog` captures batch, source, entity, key, error type/message, raw record, timestamp, and process. `audit.Data_Lineage` captures source/accepted/rejected/duplicate counts per batch. `audit.ETL_Watermark` records the maximum observed source update timestamp by source and entity; it is informational because late-arriving rows are still re-scanned.
 
-## Incremental loading contract
-Feeds should provide stable business IDs and ISO-8601 `updated_at` values. Record hashes detect unchanged replays. The loader persists watermarks only after a successful transaction. Snapshot sources without trustworthy update timestamps require a source-specific strategy before scheduling.
+## Run order
+1. Execute `sql/01_create_database_objects.sql`.
+2. Execute `sql/02_load_staging_to_warehouse.sql`.
+3. Configure `config/settings.json` locally and run `python -m src.etl --entity <entity> --input <file>`.
 
-## SCD Type 2 - approval gate
-The requirement to preserve student history with SCD Type 2 is acknowledged. No SCD2 DDL or load procedure is deployed until the Database Design owner approves the student business key, tracked attributes, effective-date convention, late-arriving changes, and historical fact lookup behavior.
+## Operational assumptions to confirm
+Stable source business IDs; ISO-8601 source timestamps; authoritative student change timestamps; source status code mappings; event-date interpretation; currency policy; late-arriving correction policy; SQL Server permissions; data retention and privacy controls. Test on a non-production database before scheduling.
