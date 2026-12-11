@@ -56,11 +56,10 @@ def run(entity: str,input_path: Path,source_name: str,load_warehouse: bool=True)
         cur=conn.cursor()
         cur.execute("SELECT LastSuccessfulUpdatedAt FROM audit.ETL_Watermark WHERE SourceSystem=? AND EntityName=?",source_name,entity)
         watermark_row=cur.fetchone(); watermark=watermark_row[0] if watermark_row else None
-        candidates=[]
-        for row in valid:
-            updated=parse_updated(row.get("updated_at"))
-            if watermark is None or updated is None or updated>watermark:
-                candidates.append((row,updated))
+        # Re-scan the feed and use the staging unique key/hash for idempotency.
+        # This deliberately accepts late-arriving source updates whose timestamp is
+        # older than the high watermark; the watermark is operational metadata only.
+        candidates=[(row,parse_updated(row.get("updated_at"))) for row in valid]
         dbcols=DB_COLUMNS[entity]
         for row,updated in candidates:
             row_hash=digest(row); key=str(row[key_field])
@@ -69,8 +68,10 @@ def run(entity: str,input_path: Path,source_name: str,load_warehouse: bool=True)
             statement=f"""IF NOT EXISTS (SELECT 1 FROM stg.{table} WHERE {dbcols[0]}=? AND SourceSystem=? AND RecordHash=?)
                 INSERT INTO stg.{table} ({','.join(dbcols)},SourceSystem,SourceUpdatedAt,BatchID,RecordHash)
                 VALUES ({placeholders})"""
-            cur.execute(statement,key,source_name,row_hash,*values,source_name,updated,batch_id,row_hash)
-            inserted += max(cur.rowcount,0)
+            cur.execute(f"SELECT 1 FROM stg.{table} WHERE {dbcols[0]}=? AND SourceSystem=? AND RecordHash=?",key,source_name,row_hash)
+            if cur.fetchone() is None:
+                cur.execute(statement,key,source_name,row_hash,*values,source_name,updated,batch_id,row_hash)
+                inserted += 1
         for row,errors in rejected:
             cur.execute("""INSERT INTO audit.ETL_ErrorLog(BatchID,SourceName,EntityName,RecordKey,ErrorType,ErrorMessage,RawRecord,ProcessName)
                 VALUES(?,?,?,?,?,?,?,?)""",batch_id,source_name,entity,str(row.get(key_field,"")),"VALIDATION","; ".join(errors),json.dumps(row,ensure_ascii=False,default=str),"src.etl")
