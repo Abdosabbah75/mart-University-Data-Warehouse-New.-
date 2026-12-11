@@ -27,7 +27,8 @@ BEGIN
         CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(s.FirstName,'|',s.LastName,'|',ISNULL(s.Email,''),'|',ISNULL(s.Department,''))),2)
  FROM stg.Student s
  WHERE NOT EXISTS(SELECT 1 FROM dw.Dim_Student d WHERE d.StudentID=s.StudentID
-   AND d.RowHash=CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(s.FirstName,'|',s.LastName,'|',ISNULL(s.Email,''),'|',ISNULL(s.Department,''))),2))
+   AND d.RowHash=CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(s.FirstName,'|',s.LastName,'|',ISNULL(s.Email,''),'|',ISNULL(s.Department,''))),2)
+   AND d.EffectiveFrom=COALESCE(s.SourceUpdatedAt,s.LoadedAt))
  ORDER BY s.StudentID,COALESCE(s.SourceUpdatedAt,s.LoadedAt),s.StageID;
  OPEN student_cursor;
  FETCH NEXT FROM student_cursor INTO @sid,@fn,@ln,@email,@dept,@effective,@hash;
