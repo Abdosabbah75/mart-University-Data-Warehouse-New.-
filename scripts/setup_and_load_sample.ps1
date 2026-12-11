@@ -40,7 +40,7 @@ Write-Host "Installing Python dependency..."
 if ($LASTEXITCODE -ne 0) { throw "Python dependency installation failed." }
 
 Write-Host "Loading six sample feeds..."
-& ".\\scripts\\run_sample_etl.ps1"
+& (Join-Path $root "scripts/run_sample_etl.ps1")
 if ($LASTEXITCODE -ne 0) { throw "Sample ETL failed." }
 
 Write-Host "Verifying warehouse counts and referential integrity..."
