@@ -64,7 +64,7 @@ def run(entity:str,input_path:Path,source_name:str)->dict[str,int]:
         for row,updated in candidates:
             h=digest(row); key=str(row[key_field])
             values=[row.get(f) for f in fields]
-            placeholders=",".join("?" for _ in range(len(dbcols)+5))
+            placeholders=",".join("?" for _ in range(len(dbcols)+4))
             sql=f"""IF NOT EXISTS (SELECT 1 FROM stg.{table} WHERE {dbcols[0]}=? AND SourceSystem=? AND RecordHash=?)
                     INSERT INTO stg.{table} ({','.join(dbcols)},SourceSystem,SourceUpdatedAt,BatchID,RecordHash)
                     VALUES ({placeholders})"""
