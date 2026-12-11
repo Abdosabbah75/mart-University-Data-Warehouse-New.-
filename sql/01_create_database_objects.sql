@@ -21,7 +21,7 @@ GO
 IF COL_LENGTH('dw.Dim_Student','EffectiveFrom') IS NULL
 BEGIN
  ALTER TABLE dw.Dim_Student ADD EffectiveFrom DATETIME2 NULL,EffectiveTo DATETIME2 NULL,IsCurrent BIT NULL,RowHash CHAR(64) NULL;
- UPDATE dw.Dim_Student SET EffectiveFrom=SYSUTCDATETIME(),IsCurrent=1,RowHash=CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(StudentID,'|',FirstName,'|',LastName,'|',ISNULL(Email,''),'|',ISNULL(Department,''))),2);
+ UPDATE dw.Dim_Student SET EffectiveFrom=CONVERT(DATETIME2,'1900-01-01'),IsCurrent=1,RowHash=CONVERT(CHAR(64),HASHBYTES('SHA2_256',CONCAT(FirstName,'|',LastName,'|',ISNULL(Email,''),'|',ISNULL(Department,''))),2);
  ALTER TABLE dw.Dim_Student ALTER COLUMN EffectiveFrom DATETIME2 NOT NULL;
  ALTER TABLE dw.Dim_Student ALTER COLUMN IsCurrent BIT NOT NULL;
  ALTER TABLE dw.Dim_Student ALTER COLUMN RowHash CHAR(64) NOT NULL;
